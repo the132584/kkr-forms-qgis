@@ -1,0 +1,19 @@
+[general]
+name=KKR DakLak Forms
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Export Dak Lak forest inventory Excel forms from MapInfo TAB layers.
+version=1.3.1
+author=NDT
+email=dinhthe1504@gmail.com
+about=Export the supplied Dak Lak forest inventory Excel forms from MapInfo TAB layers, preserving the workbook layout. The plugin looks up forest-status codes and calculates wood, bamboo and carbon stock for each lot before writing values back to the TAB layer.
+homepage=https://github.com/the132584/kkr-forms-qgis
+repository=https://github.com/the132584/kkr-forms-qgis
+tracker=https://github.com/the132584/kkr-forms-qgis/issues
+tags=forestry,forest inventory,mapinfo,excel,vietnam
+license=GPL-3.0-or-later
+changelog=1.3.1 - Publication metadata, GPL-3.0-or-later license and source-package notices.
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
