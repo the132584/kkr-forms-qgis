@@ -1,8 +1,8 @@
 # KKR DakLak Forms
 
-## Công cụ hỗ trợ kiểm kê rừng v2.4.3
+## Công cụ hỗ trợ kiểm kê rừng v2.4.4
 
-[Tải bản cài ZIP](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/forest_lot_editor.2.4.3.zip) · [Kho cập nhật KKR Đắk Lắk Updates](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/plugins.xml)
+[Tải bản cài ZIP](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/forest_lot_editor.2.4.4.zip) · [Kho cập nhật KKR Đắk Lắk Updates](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/plugins.xml)
 
 Trong QGIS, mở **Trình quản lý phần mở rộng → Thiết lập → Thêm**. Đặt tên kho là **KKR Đắk Lắk Updates** và dán địa chỉ sau vào ô URL.
 
@@ -13,6 +13,10 @@ https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/plugins.xml
 Tìm **Công cụ hỗ trợ kiểm kê rừng** để cài đặt hoặc nâng cấp. Nếu đã thêm kho, chỉ cần tải lại danh sách và chọn nâng cấp.
 
 Để **Trích lục**, chọn một hoặc nhiều vùng trên lớp ranh, nhấn logo Kiểm lâm rồi chọn **Trích lục** cạnh **Xuất biểu KKR**, cùng hàng với **Cắt lô** và **Gộp lô**. Tích các lớp vùng, đường hoặc điểm rồi bấm **Xem trước → Tạo lớp mới**. Công cụ giữ phần trong ranh và giữ nguyên lớp nguồn. Lớp tạm sẽ mất khi đóng QGIS. Chọn MapInfo TAB 15 hoặc GeoPackage để lưu lâu dài.
+
+### Chế độ bắt điểm Topo
+
+Từ bản 2.4.4, nút **Số hóa chuẩn** được đổi tên thành **Chế độ bắt điểm Topo**. Khi bật chế độ này, QGIS bắt điểm vào đỉnh và cạnh trong phạm vi 10 pixel, cho phép chỉnh sửa đỉnh chung và tránh chồng lấn trên lớp hiện tại. Nút **Hút thuộc tính** đã được gỡ. Bạn vẫn có thể dùng **Sửa thuộc tính lô** để cập nhật các lô đang chọn hoặc cả lớp.
 
 ### Diện tích phẳng khi trích lục
 
