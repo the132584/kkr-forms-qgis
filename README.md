@@ -1,8 +1,8 @@
 # KKR DakLak Forms
 
-## Công cụ hỗ trợ kiểm kê rừng v2.4.2
+## Công cụ hỗ trợ kiểm kê rừng v2.4.3
 
-[Tải bản cài ZIP](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/forest_lot_editor.2.4.2.zip) · [Kho cập nhật KKR Đắk Lắk Updates](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/plugins.xml)
+[Tải bản cài ZIP](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/forest_lot_editor.2.4.3.zip) · [Kho cập nhật KKR Đắk Lắk Updates](https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/plugins.xml)
 
 Trong QGIS, mở **Trình quản lý phần mở rộng → Thiết lập → Thêm**. Đặt tên kho là **KKR Đắk Lắk Updates** và dán địa chỉ sau vào ô URL.
 
@@ -12,13 +12,15 @@ https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/plugins.xml
 
 Tìm **Công cụ hỗ trợ kiểm kê rừng** để cài đặt hoặc nâng cấp. Nếu đã thêm kho, chỉ cần tải lại danh sách và chọn nâng cấp.
 
-Để **Trích lục**, chọn một hoặc nhiều vùng trên lớp ranh, nhấn logo Kiểm lâm và mở **Trích lục**. Tích các lớp vùng, đường hoặc điểm rồi bấm **Xem trước → Tạo lớp mới**. Công cụ giữ phần trong ranh và giữ nguyên lớp nguồn. Lớp tạm sẽ mất khi đóng QGIS. Chọn MapInfo TAB 15 hoặc GeoPackage để lưu lâu dài.
+Để **Trích lục**, chọn một hoặc nhiều vùng trên lớp ranh, nhấn logo Kiểm lâm rồi chọn **Trích lục** cạnh **Xuất biểu KKR**, cùng hàng với **Cắt lô** và **Gộp lô**. Tích các lớp vùng, đường hoặc điểm rồi bấm **Xem trước → Tạo lớp mới**. Công cụ giữ phần trong ranh và giữ nguyên lớp nguồn. Lớp tạm sẽ mất khi đóng QGIS. Chọn MapInfo TAB 15 hoặc GeoPackage để lưu lâu dài.
 
 ### Diện tích phẳng khi trích lục
 
-Tùy chọn **Tính lại diện tích phẳng vào dtich (ha)** được bật sẵn cho lớp vùng. Mỗi đối tượng trong lớp mới có diện tích tính theo hình học sau khi trích, lưu đến 6 chữ số thập phân. Bảng xem trước hiển thị tổng diện tích từng lớp. Đường và điểm vẫn được trích bình thường.
+Tùy chọn **Tính lại diện tích phẳng vào dtich (ha)** được bật sẵn cho lớp vùng. Công cụ tính diện tích từng vùng sau khi trích và làm tròn đến **2 chữ số thập phân** trước khi ghi vào `dtich`. Tổng trong bảng xem trước bằng tổng các giá trị đã làm tròn. Vùng nhỏ hơn 50 m² vẫn được giữ với diện tích 0,00 ha. Đường và điểm vẫn được trích bình thường.
 
 Với lớp có tọa độ kinh, vĩ độ, chọn hệ phẳng phù hợp để đo. Mặc định cho Đắk Lắk là VN-2000 (EPSG:9218). Khi giữ thuộc tính, trữ lượng và tọa độ vẫn là giá trị của lô gốc. Nếu cần trữ lượng cho phần đã cắt, hãy tính lại trên lớp kết quả trước khi xuất biểu.
+
+Trong **Cấu hình trường** và **Sửa thuộc tính lô**, `ngsinh` là **Tình trạng nguyên sinh**. Công cụ không còn tự ghép `ngay_sinh` hoặc `namsinh` vào trường này.
 
 ## Hợp phần xuất biểu KKR độc lập
 

@@ -1,19 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugins>
-  <pyqgis_plugin name="Công cụ hỗ trợ kiểm kê rừng" version="2.4.2">
+  <pyqgis_plugin name="Công cụ hỗ trợ kiểm kê rừng" version="2.4.3">
     <description>Trích lục theo vùng chọn, sửa thuộc tính trên lớp MapInfo, cắt gộp lô rừng và xuất biểu kiểm kê KKR Đắk Lắk ra Excel.</description>
     <about>Công cụ biên tập lô rừng Forest Lot Editor 2.0.1 tích hợp hợp phần xuất biểu kiểm kê KKR Đắk Lắk 2.0.4. Hỗ trợ cắt, gộp, đánh số lô, kiểm tra logic và xuất các biểu Excel. Hợp phần KKR: NDT.</about>
-    <version>2.4.2</version>
+    <version>2.4.3</version>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://github.com/the132584/kkr-forms-qgis</homepage>
-    <file_name>forest_lot_editor.2.4.2.zip</file_name>
-    <download_url>https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/forest_lot_editor.2.4.2.zip</download_url>
+    <file_name>forest_lot_editor.2.4.3.zip</file_name>
+    <download_url>https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/forest_lot_editor.2.4.3.zip</download_url>
     <icon>https://raw.githubusercontent.com/the132584/kkr-forms-qgis/main/kkr_dla_icon.png</icon>
     <author_name>Forestry GIS Team</author_name>
     <category>Vector</category>
     <tags>forestry,lam nghiep,kiem lam,cat lo,gop lo,TT 16/2025,TCVN 11565,FRMS</tags>
-    <changelog>2.4.2 - Tính diện tích phẳng (ha) theo hình học từng vùng kết quả, ghi dtich và hiển thị tổng diện tích từng lớp. Giữ nguyên trữ lượng và tọa độ.
+    <changelog>2.4.3 - Sửa nhãn ngsinh thành Tình trạng nguyên sinh. Đưa Trích lục vào hàng công cụ chính và làm tròn diện tích từng vùng kết quả đến 0,01 ha.
+2.4.2 - Tính diện tích phẳng (ha) theo hình học từng vùng kết quả, ghi dtich và hiển thị tổng diện tích từng lớp. Giữ nguyên trữ lượng và tọa độ.
 2.4.1 - Trích lục theo hình học cho vùng, đường và điểm. Có thể giữ thuộc tính gốc hoặc chỉ lấy hình học và ID_GOC. Không tính lại hay kiểm tra trường kiểm kê.
 2.4.0 - Trích lục nhiều lớp vùng, đường và điểm theo vùng đã chọn. Xem trước và tạo lớp tạm, bộ TAB hoặc GeoPackage. Giữ nguyên lớp nguồn.
 2.3.0 - Sửa thuộc tính lô đang chọn hoặc toàn lớp, xem trước giá trị cũ và mới, hoàn tác cả lượt trước khi lưu. Hỗ trợ TCVN3 và đồng bộ mã trạng thái, trữ lượng.
